@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="h-full">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>YouAndMe Networks · Tailwind Showcase</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              display: ["'Poppins'", "'Noto Sans SC'", 'system-ui', 'sans-serif'],
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@500;700&family=Poppins:wght@600;800&display=swap');
+
+      @keyframes gradientFlow {
+        0% {
+          transform: translate3d(-10%, -10%, 0) scale(1);
+        }
+        50% {
+          transform: translate3d(10%, 10%, 0) scale(1.2);
+        }
+        100% {
+          transform: translate3d(-10%, -10%, 0) scale(1);
+        }
+      }
+
+      @keyframes fadeOut {
+        0%,
+        40% {
+          opacity: 1;
+          filter: drop-shadow(0 0 25px rgba(255, 255, 255, 0.55));
+        }
+        100% {
+          opacity: 0;
+          filter: drop-shadow(0 0 0 rgba(255, 255, 255, 0));
+        }
+      }
+
+      @keyframes fadeIn {
+        0%,
+        55% {
+          opacity: 0;
+          letter-spacing: 0.4rem;
+          filter: drop-shadow(0 0 0 rgba(255, 255, 255, 0));
+        }
+        100% {
+          opacity: 1;
+          letter-spacing: 0.2rem;
+          filter: drop-shadow(0 0 25px rgba(255, 255, 255, 0.45));
+        }
+      }
+    </style>
+  </head>
+  <body class="h-full bg-slate-950 antialiased">
+    <main class="relative flex min-h-screen items-center justify-center overflow-hidden">
+      <div
+        class="absolute inset-0 -z-10 bg-[radial-gradient(circle_at_top,_rgba(56,189,248,0.35),_transparent_55%)]"
+      ></div>
+      <div
+        class="pointer-events-none absolute inset-0 -z-10 animate-[gradientFlow_16s_ease-in-out_infinite] bg-[conic-gradient(from_45deg,_rgba(250,204,21,0.28),_rgba(217,70,239,0.25),_rgba(59,130,246,0.32))] blur-3xl"
+      ></div>
+      <div class="relative text-center">
+        <p class="mb-8 text-sm uppercase tracking-[0.5rem] text-sky-200/70">
+          光影交织的数字世界
+        </p>
+        <div class="relative">
+          <span
+            class="block font-display text-4xl text-transparent sm:text-5xl md:text-6xl lg:text-7xl"
+          >
+            <span
+              class="block bg-gradient-to-r from-sky-200 via-fuchsia-200 to-amber-200 bg-clip-text text-transparent opacity-0"
+              aria-hidden="true"
+            >
+              YAM.net
+            </span>
+          </span>
+          <span
+            class="absolute inset-0 flex items-center justify-center"
+            aria-hidden="true"
+          >
+            <span
+              class="relative block font-display text-4xl tracking-[0.25rem] text-white sm:text-5xl md:text-6xl lg:text-7xl animate-[fadeOut_7s_ease-in-out_forwards]"
+            >
+              YouAndMe Networks
+            </span>
+          </span>
+          <span
+            class="absolute inset-0 flex items-center justify-center"
+            aria-hidden="true"
+          >
+            <span
+              class="relative block font-display text-4xl tracking-[0.2rem] bg-gradient-to-r from-sky-200 via-fuchsia-200 to-amber-200 bg-clip-text text-transparent sm:text-5xl md:text-6xl lg:text-7xl animate-[fadeIn_7s_ease-in-out_forwards] [animation-delay:3.2s]"
+            >
+              YAM.net
+            </span>
+          </span>
+        </div>
+        <p class="mt-10 text-base text-slate-300/80 sm:text-lg">
+          连接你我，点亮无限想象。
+        </p>
+      </div>
+    </main>
+  </body>
+</html>
