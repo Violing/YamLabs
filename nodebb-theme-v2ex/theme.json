@@ -1,0 +1,10 @@
+{
+  "name": "V2EX",
+  "templates": {
+    "layout": "layouts/layout.tpl"
+  },
+  "partials": {
+    "header": "partials/header.tpl",
+    "footer": "partials/footer.tpl"
+  }
+}

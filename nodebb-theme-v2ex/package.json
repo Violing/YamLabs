@@ -1,0 +1,19 @@
+{
+  "name": "nodebb-theme-v2ex",
+  "version": "1.0.0",
+  "description": "A NodeBB 4.0 theme inspired by V2EX's minimalist community aesthetic.",
+  "main": "library.js",
+  "keywords": [
+    "nodebb",
+    "theme",
+    "v2ex"
+  ],
+  "author": "YamLabs",
+  "license": "MIT",
+  "nbbpm": {
+    "compatibility": "^4.0.0"
+  },
+  "dependencies": {
+    "less": "^4.2.0"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "nodebb-theme-v2ex",
+  "name": "NodeBB Theme V2EX",
+  "description": "A V2EX-inspired theme for NodeBB 4.0.",
+  "url": "https://github.com/yamlabs/nodebb-theme-v2ex",
+  "library": "./library.js",
+  "hooks": [
+    { "hook": "static:app.load", "method": "init" }
+  ],
+  "scripts": [
+    "./client.js"
+  ],
+  "less": [
+    "less/style.less"
+  ],
+  "templates": "./templates"
+}
