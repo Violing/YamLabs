@@ -1,0 +1,25 @@
+{
+  "id": "nodebb-theme-v2ex",
+  "name": "NodeBB Theme V2EX",
+  "description": "A clean V2EX-inspired experience for NodeBB 4.0.",
+  "version": "1.0.0",
+  "url": "https://github.com/yamlabs/nodebb-theme-v2ex",
+  "library": "theme.js",
+  "staticDirs": {
+    "static": "static"
+  },
+  "scripts": [
+    "static/js/navigation.js"
+  ],
+  "less": [
+    "less/theme.less"
+  ],
+  "templates": "templates",
+  "hooks": [
+    { "hook": "static:app.load", "method": "init" },
+    { "hook": "filter:admin.header.build", "method": "addAdminNavigation" }
+  ],
+  "nbbpm": {
+    "compatibility": "^4.0.0"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "name": "nodebb-theme-v2ex",
+  "version": "1.0.0",
+  "description": "A V2EX-inspired theme for NodeBB 4.0",
+  "main": "theme.js",
+  "keywords": [
+    "nodebb",
+    "theme",
+    "v2ex"
+  ],
+  "author": "YamLabs",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yamlabs/nodebb-theme-v2ex"
+  },
+  "nbbpm": {
+    "compatibility": "^4.0.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
